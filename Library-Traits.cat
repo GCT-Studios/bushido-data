@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue name="Library-Traits" id="8335-cda4-b21f-cef1" battleScribeVersion="2.03" gameSystemId="62e4-ab79-1c4c-9ffe" gameSystemRevision="19" library="true" revision="13" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue name="Library-Traits" id="8335-cda4-b21f-cef1" battleScribeVersion="2.03" gameSystemId="62e4-ab79-1c4c-9ffe" gameSystemRevision="19" library="true" revision="14" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <categoryEntries>
     <categoryEntry name="Armour" id="f322-702a-ff62-b37e" hidden="false"/>
     <categoryEntry name="Blood of Orochi" id="a678-8869-7918-cb24" hidden="false"/>
@@ -443,6 +443,18 @@ This effect expires in the End Phase.</description>
     <rule name="Peacock&apos;s Pride" id="4e92-0b61-7919-b58a" hidden="false">
       <description>While two or more Friendly models with this rule are within 3&quot; of each other, Enemy Samurai or Ashigaru models must spend one Ki Token to enter BtB with either model when declaring a Melee or Charge Action.
 This is a Trap effect.</description>
+    </rule>
+    <rule name="Jukeisha" id="eba3-1abd-2561-6ed4" hidden="false">
+      <description>This model may not have Enhancement - Equipment Attached.
+If this model is in the Minimoto faction, it may only be included in a Warband that has recruited Masaema Hikaru or the Delve into the Underworld Theme.
+This model may not gain Ki Tokens except during Ki Generation.</description>
+    </rule>
+    <rule name="Tate" id="9e83-47a4-d475-ad76" hidden="false">
+      <description>A model with Tate is always considered in cover and gains Armour (+1) unless Surprised.  
+This model provides cover to other models as if it were a Terrain element.</description>
+    </rule>
+    <rule name="Shield" id="6ef3-fd66-f5ba-09fc" hidden="false">
+      <description>This model has Parry (+1), Ranged Defence (+1) and Armour (+1) unless Surprised.</description>
     </rule>
   </sharedRules>
 </catalogue>

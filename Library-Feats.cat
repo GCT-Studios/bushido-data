@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue name="Library-Feats" id="b586-d588-5153-3d1d" battleScribeVersion="2.03" gameSystemId="62e4-ab79-1c4c-9ffe" gameSystemRevision="19" library="true" revision="61" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue name="Library-Feats" id="b586-d588-5153-3d1d" battleScribeVersion="2.03" gameSystemId="62e4-ab79-1c4c-9ffe" gameSystemRevision="19" library="true" revision="62" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <catalogueLinks>
     <catalogueLink name="Library-Traits" id="66fe-29c4-5307-bad4" importRootEntries="true" targetId="8335-cda4-b21f-cef1" type="catalogue"/>
     <catalogueLink name="Library-SpecialAbilities" id="4d67-cd01-2f57-711f" importRootEntries="true" targetId="2ca6-d249-0ab5-53c7" type="catalogue"/>
@@ -10024,6 +10024,203 @@ If used on an Enemy model you must succeed in an Opposed Ki Test.</characteristi
             <characteristic name="Subject" typeId="4ac8-2bb1-0c84-f088">Personal</characteristic>
             <characteristic name="Limitation" typeId="6fc9-5d13-2687-b2a5"/>
             <characteristic name="Description" typeId="f804-b969-00da-2123">Auras centred on this model do not end in the End Phase.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </infoGroup>
+    <infoGroup name="Remember Your Training" id="8d2b-1dac-ea0f-771e" hidden="false">
+      <infoLinks>
+        <infoLink name="Resistance " id="ce08-f235-f649-a7f9" hidden="false" targetId="7e3f-9dc3-cacb-469f" type="rule"/>
+      </infoLinks>
+      <profiles>
+        <profile name="Remember Your Training" id="5c27-fba2-2cd3-ffdd" hidden="false" typeId="993a-e62a-7922-0ccb" typeName="Ki Feat">
+          <characteristics>
+            <characteristic name="Cost" typeId="a126-54d9-0a27-f4b6">3</characteristic>
+            <characteristic name="Timing" typeId="f8a8-8a3e-ef58-4c61">Active</characteristic>
+            <characteristic name="Subject" typeId="4ac8-2bb1-0c84-f088">Aura ∞&quot;</characteristic>
+            <characteristic name="Limitation" typeId="6fc9-5d13-2687-b2a5">OpT</characteristic>
+            <characteristic name="Description" typeId="f804-b969-00da-2123">Friendly Faction Ashigaru and Jukeisha models in the Aura gain Resistance (+2).</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </infoGroup>
+    <infoGroup name="Tora! Tora! Tora!" id="a0ea-4e20-c814-7f64" hidden="false">
+      <infoLinks>
+        <infoLink name="Aggressive" id="180b-e60b-1357-5f4c" hidden="false" targetId="a445-e041-8d5f-aa28" type="rule"/>
+      </infoLinks>
+      <profiles>
+        <profile name="Tora! Tora! Tora!" id="cbab-3717-80e1-f96d" hidden="false" typeId="993a-e62a-7922-0ccb" typeName="Ki Feat">
+          <characteristics>
+            <characteristic name="Cost" typeId="a126-54d9-0a27-f4b6">2</characteristic>
+            <characteristic name="Timing" typeId="f8a8-8a3e-ef58-4c61">Active</characteristic>
+            <characteristic name="Subject" typeId="4ac8-2bb1-0c84-f088">Aura ∞&quot;</characteristic>
+            <characteristic name="Limitation" typeId="6fc9-5d13-2687-b2a5"/>
+            <characteristic name="Description" typeId="f804-b969-00da-2123">Friendly Faction Ashigaru, Jukeisha models in the Aura reduce the cost of their listed Special Attacks in a Melee Exchange by -1 to a minimum of zero.  
+This model gains an Impetuous Marker and Aggressive until the End Phase.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </infoGroup>
+    <infoGroup name="Fire in the Hole!" id="4251-7421-5d47-d2d1" hidden="false">
+      <profiles>
+        <profile name="Fire in the Hole!" id="d1d0-b22b-f4c9-b209" hidden="false" typeId="993a-e62a-7922-0ccb" typeName="Ki Feat">
+          <characteristics>
+            <characteristic name="Cost" typeId="a126-54d9-0a27-f4b6">1</characteristic>
+            <characteristic name="Timing" typeId="f8a8-8a3e-ef58-4c61">Simple</characteristic>
+            <characteristic name="Subject" typeId="4ac8-2bb1-0c84-f088">Special 5&quot;</characteristic>
+            <characteristic name="Limitation" typeId="6fc9-5d13-2687-b2a5">noBtB</characteristic>
+            <characteristic name="Description" typeId="f804-b969-00da-2123">Remove one Ammo Counter from this model.  
+Select a point on the Battlefield within 5&quot; and place a Grenade Terrain element.  
+In the next Starting Phase, centre a 2&quot; Pulse on that terrain.  
+Models in the Pulse gain a Fire (2) Marker and Stunned Marker, then remove this terrain from the Battlefield.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </infoGroup>
+    <infoGroup name="Arsonist&apos;s Atonement" id="e2c0-1cb9-394f-acc1" hidden="false">
+      <profiles>
+        <profile name="Arsonist&apos;s Atonement" id="8db6-4088-b99f-2dee" hidden="false" typeId="993a-e62a-7922-0ccb" typeName="Ki Feat">
+          <characteristics>
+            <characteristic name="Cost" typeId="a126-54d9-0a27-f4b6">1</characteristic>
+            <characteristic name="Timing" typeId="f8a8-8a3e-ef58-4c61">Instant</characteristic>
+            <characteristic name="Subject" typeId="4ac8-2bb1-0c84-f088">Special 2&quot;</characteristic>
+            <characteristic name="Limitation" typeId="6fc9-5d13-2687-b2a5">OpG</characteristic>
+            <characteristic name="Description" typeId="f804-b969-00da-2123">Remove one Ammo Counter from this model.  
+Models within 2&quot; of this model gain a Fire (2) Marker.  
+Then, remove this model from play.  
+Gain X Atonement Counters where X is the number of Fire Markers gained by Enemy models due to this Ki Feat.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </infoGroup>
+    <infoGroup name="Beast&apos;s Atonement" id="9508-e1a2-4e7d-2520" hidden="false">
+      <profiles>
+        <profile name="Beast&apos;s Atonement" id="561c-b024-b576-df44" hidden="false" typeId="993a-e62a-7922-0ccb" typeName="Ki Feat">
+          <characteristics>
+            <characteristic name="Cost" typeId="a126-54d9-0a27-f4b6">2</characteristic>
+            <characteristic name="Timing" typeId="f8a8-8a3e-ef58-4c61">Active</characteristic>
+            <characteristic name="Subject" typeId="4ac8-2bb1-0c84-f088">Personal</characteristic>
+            <characteristic name="Limitation" typeId="6fc9-5d13-2687-b2a5">OpG</characteristic>
+            <characteristic name="Description" typeId="f804-b969-00da-2123">Reduce this model&apos;s Melee Statistic to two until the end of the Game.  
+Gain two Atonement Counters.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </infoGroup>
+    <infoGroup name="Blasphemist&apos;s Atonement" id="87d3-0424-5900-a459" hidden="false">
+      <profiles>
+        <profile name="Blasphemist&apos;s Atonement" id="d9d3-2db9-3ae6-426f" hidden="false" typeId="993a-e62a-7922-0ccb" typeName="Ki Feat">
+          <characteristics>
+            <characteristic name="Cost" typeId="a126-54d9-0a27-f4b6">2</characteristic>
+            <characteristic name="Timing" typeId="f8a8-8a3e-ef58-4c61">Active</characteristic>
+            <characteristic name="Subject" typeId="4ac8-2bb1-0c84-f088">Personal</characteristic>
+            <characteristic name="Limitation" typeId="6fc9-5d13-2687-b2a5">OpG</characteristic>
+            <characteristic name="Description" typeId="f804-b969-00da-2123">Gain one Atonement Counter.  
+If this model performed a Wait Action this turn, gain one additional Atonement Counter.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </infoGroup>
+    <infoGroup name="Deserter&apos;s Atonement" id="3979-c9bb-3cab-90ef" hidden="false">
+      <profiles>
+        <profile name="Deserter&apos;s Atonement" id="df26-58b4-eeeb-de1f" hidden="false" typeId="993a-e62a-7922-0ccb" typeName="Ki Feat">
+          <characteristics>
+            <characteristic name="Cost" typeId="a126-54d9-0a27-f4b6">1</characteristic>
+            <characteristic name="Timing" typeId="f8a8-8a3e-ef58-4c61">Active</characteristic>
+            <characteristic name="Subject" typeId="4ac8-2bb1-0c84-f088">Personal</characteristic>
+            <characteristic name="Limitation" typeId="6fc9-5d13-2687-b2a5">OpG</characteristic>
+            <characteristic name="Description" typeId="f804-b969-00da-2123">After this model participates in a Melee Exchange in which the Enemy model suffered a Melee Assist penalty, gain one Atonement Counter.  
+If this model also performed a Charge Action this turn, gain one additional Atonement Counter.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </infoGroup>
+    <infoGroup name="Drunkard&apos;s Atonement" id="f636-f2f9-dd97-2df6" hidden="false">
+      <profiles>
+        <profile name="Drunkard&apos;s Atonement" id="5183-0b2b-1b21-b753" hidden="false" typeId="993a-e62a-7922-0ccb" typeName="Ki Feat">
+          <characteristics>
+            <characteristic name="Cost" typeId="a126-54d9-0a27-f4b6">2</characteristic>
+            <characteristic name="Timing" typeId="f8a8-8a3e-ef58-4c61">Active</characteristic>
+            <characteristic name="Subject" typeId="4ac8-2bb1-0c84-f088">Target 6&quot;</characteristic>
+            <characteristic name="Limitation" typeId="6fc9-5d13-2687-b2a5">OpT</characteristic>
+            <characteristic name="Description" typeId="f804-b969-00da-2123">Target other Friendly Jukeisha model gains +1 to its Melee Pool or Ranged Pool until the End Phase.  
+Use this Ki Feat only if this model or a Target model is within a Scenario Zone or in BtB with a Scenario Objective.  
+Gain one Atonement Counter.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </infoGroup>
+    <infoGroup name="Kinslayer&apos;s Atonement" id="db4f-11a5-bb62-e7b4" hidden="false">
+      <profiles>
+        <profile name="Kinslayer&apos;s Atonement" id="bf64-4086-b858-d8b7" hidden="false" typeId="993a-e62a-7922-0ccb" typeName="Ki Feat">
+          <characteristics>
+            <characteristic name="Cost" typeId="a126-54d9-0a27-f4b6">1</characteristic>
+            <characteristic name="Timing" typeId="f8a8-8a3e-ef58-4c61">Instant</characteristic>
+            <characteristic name="Subject" typeId="4ac8-2bb1-0c84-f088">Pulse 2&quot;</characteristic>
+            <characteristic name="Limitation" typeId="6fc9-5d13-2687-b2a5">OpT, noBtB</characteristic>
+            <characteristic name="Description" typeId="f804-b969-00da-2123">When an Enemy model makes a Melee Damage Roll against a Friendly Ashigaru model within the Pulse, instead make a Damage Roll against this model.  
+Apply any Special Attacks and other effects as already declared (including State Markers) against this model.  
+Gain one Atonement Counter.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </infoGroup>
+    <infoGroup name="Thief&apos;s Atonement" id="ed95-cda1-90c1-3059" hidden="false">
+      <profiles>
+        <profile name="Thief&apos;s Atonement" id="0075-8136-8d33-f4d8" hidden="false" typeId="993a-e62a-7922-0ccb" typeName="Ki Feat">
+          <characteristics>
+            <characteristic name="Cost" typeId="a126-54d9-0a27-f4b6">0</characteristic>
+            <characteristic name="Timing" typeId="f8a8-8a3e-ef58-4c61">Active</characteristic>
+            <characteristic name="Subject" typeId="4ac8-2bb1-0c84-f088">Special BtB</characteristic>
+            <characteristic name="Limitation" typeId="6fc9-5d13-2687-b2a5">OpG</characteristic>
+            <characteristic name="Description" typeId="f804-b969-00da-2123">Remove the Hammer Melee Weapon and the Tate rule from this model.  
+Put a Tate terrain into play in BtB with this model not overlapping Impassible Terrain or any models.  
+This model loses the Tate rule for the rest of the game.  
+Gain two Atonement Counters.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </infoGroup>
+    <infoGroup name="Unsettling Mumbling" id="fa88-46e8-ba21-554b" hidden="false">
+      <profiles>
+        <profile name="Unsettling Mumbling" id="fd9c-a7f7-195c-4801" hidden="false" typeId="993a-e62a-7922-0ccb" typeName="Ki Feat">
+          <characteristics>
+            <characteristic name="Cost" typeId="a126-54d9-0a27-f4b6">1</characteristic>
+            <characteristic name="Timing" typeId="f8a8-8a3e-ef58-4c61">Active</characteristic>
+            <characteristic name="Subject" typeId="4ac8-2bb1-0c84-f088">Target 6&quot;</characteristic>
+            <characteristic name="Limitation" typeId="6fc9-5d13-2687-b2a5">OpT</characteristic>
+            <characteristic name="Description" typeId="f804-b969-00da-2123">Target Enemy model must perform a Ki Challenge test (6).  
+If it fails, that model gains a Frightened Marker.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </infoGroup>
+    <infoGroup name="Survival Instinct" id="de21-bd3c-8900-6320" hidden="false">
+      <infoLinks>
+        <infoLink name="Sixth Sense" id="92d8-b3f0-3dd5-6545" hidden="false" targetId="ec49-3908-f1d1-8de2" type="rule"/>
+      </infoLinks>
+      <profiles>
+        <profile name="Survival Instinct" id="47b5-e62e-0eff-8fab" hidden="false" typeId="993a-e62a-7922-0ccb" typeName="Ki Feat">
+          <characteristics>
+            <characteristic name="Cost" typeId="a126-54d9-0a27-f4b6">1</characteristic>
+            <characteristic name="Timing" typeId="f8a8-8a3e-ef58-4c61">Instant</characteristic>
+            <characteristic name="Subject" typeId="4ac8-2bb1-0c84-f088">Personal</characteristic>
+            <characteristic name="Limitation" typeId="6fc9-5d13-2687-b2a5"/>
+            <characteristic name="Description" typeId="f804-b969-00da-2123">This model gains Sixth Sense until the end of the current activation.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </infoGroup>
+    <infoGroup name="Spike Shut" id="98bd-f55f-1d94-fd5f" hidden="false">
+      <profiles>
+        <profile name="Spike Shut" id="00cd-b0e2-55f3-253a" hidden="false" typeId="993a-e62a-7922-0ccb" typeName="Ki Feat">
+          <characteristics>
+            <characteristic name="Cost" typeId="a126-54d9-0a27-f4b6">1</characteristic>
+            <characteristic name="Timing" typeId="f8a8-8a3e-ef58-4c61">Active</characteristic>
+            <characteristic name="Subject" typeId="4ac8-2bb1-0c84-f088">Special</characteristic>
+            <characteristic name="Limitation" typeId="6fc9-5d13-2687-b2a5">OpG</characteristic>
+            <characteristic name="Description" typeId="f804-b969-00da-2123">Place a Tate Terrain element in BtB with this model not overlapping Impassible Terrain or any models.  
+This model loses the Tate rule for the rest of the game.</characteristic>
           </characteristics>
         </profile>
       </profiles>
