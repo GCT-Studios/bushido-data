@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<gameSystem name="Bushido: Risen Sun" id="62e4-ab79-1c4c-9ffe" battleScribeVersion="2.03" revision="29" type="gameSystem" xmlns="http://www.battlescribe.net/schema/gameSystemSchema">
+<gameSystem name="Bushido: Risen Sun" id="62e4-ab79-1c4c-9ffe" battleScribeVersion="2.03" icon="icons/system.webp" revision="29" type="gameSystem" xmlns="http://www.battlescribe.net/schema/gameSystemSchema">
   <categoryEntries>
     <categoryEntry name="Faction Event Cards" id="d360-71aa-ca22-ba3c" hidden="false"/>
     <categoryEntry name="Faction Terrain Cards" id="bbd2-e0c8-797a-3f03" hidden="false"/>

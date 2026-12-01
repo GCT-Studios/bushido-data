@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue name="The Savage Wave" id="0b85-0901-eb64-b84b" battleScribeVersion="2.03" gameSystemId="62e4-ab79-1c4c-9ffe" gameSystemRevision="19" library="false" revision="59" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue name="The Savage Wave" id="0b85-0901-eb64-b84b" battleScribeVersion="2.03" gameSystemId="62e4-ab79-1c4c-9ffe" gameSystemRevision="19" icon="icons/factions/the-savage-wave.webp" library="false" revision="59" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <catalogueLinks>
     <catalogueLink name="Library_Ronin" id="ca40-e116-b927-1584" importRootEntries="true" targetId="b489-b304-948d-52d0" type="catalogue"/>
   </catalogueLinks>
@@ -5244,8 +5244,7 @@ Deploy a terrain element as usual as part of the Ranged Attack.</characteristic
       <profiles>
         <profile name="Fiery Wroth" id="e8d0-61d7-34c8-1aab" hidden="false" typeId="d2bb-86b4-edf3-c4e5" typeName="Special Card">
           <characteristics>
-            <characteristic name="Description" typeId="b4b7-5338-e8e2-41fd">
-</characteristic>
+            <characteristic name="Description" typeId="b4b7-5338-e8e2-41fd"/>
           </characteristics>
         </profile>
       </profiles>

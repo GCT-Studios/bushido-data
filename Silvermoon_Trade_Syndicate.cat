@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue name="Silvermoon Trade Syndicate" id="6a8f-b352-80c6-855f" battleScribeVersion="2.03" gameSystemId="62e4-ab79-1c4c-9ffe" gameSystemRevision="20" library="false" revision="59" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue name="Silvermoon Trade Syndicate" id="6a8f-b352-80c6-855f" battleScribeVersion="2.03" gameSystemId="62e4-ab79-1c4c-9ffe" gameSystemRevision="20" icon="icons/factions/silvermoon-trade-syndicate.webp" library="false" revision="59" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <catalogueLinks>
     <catalogueLink name="Library_Ronin" id="0010-319a-e539-0162" importRootEntries="true" targetId="b489-b304-948d-52d0" type="catalogue"/>
   </catalogueLinks>

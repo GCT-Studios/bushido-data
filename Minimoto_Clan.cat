@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue name="Minimoto Clan" id="d2c8-91e9-1a97-89b4" battleScribeVersion="2.03" gameSystemId="62e4-ab79-1c4c-9ffe" gameSystemRevision="19" library="false" revision="58" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue name="Minimoto Clan" id="d2c8-91e9-1a97-89b4" battleScribeVersion="2.03" gameSystemId="62e4-ab79-1c4c-9ffe" gameSystemRevision="19" icon="icons/factions/minimoto-clan.webp" library="false" revision="58" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <catalogueLinks>
     <catalogueLink name="Library_Ronin" id="b489-b304-948d-52d0" importRootEntries="true" targetId="b489-b304-948d-52d0" type="catalogue"/>
   </catalogueLinks>
@@ -5110,8 +5110,7 @@ Requirement [The Legation]</characteristic>
             <profile name="Bear&apos;s Indignation" id="e759-d318-058b-6356" hidden="false" typeId="2f00-4eb0-a8cb-7022" typeName="Unique Effects">
               <characteristics>
                 <characteristic name="Description" typeId="6de4-d067-c2aa-0dc2">While this model has at least 4 marked Wound boxes, Enemy models in a Melee Exchange with this model may not declare use of Instant or Active Ki Feats. 
-This effect cannot prevent an Enemy model from using a declared Ki Feat.
-</characteristic>
+This effect cannot prevent an Enemy model from using a declared Ki Feat.</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -5356,8 +5355,7 @@ When using this weapon in a Melee Exchange, this model benefits from Prowess [At
             <profile name="Unarmed" id="8abe-a56d-703f-df3d" hidden="false" typeId="2b50-015d-0ea9-d9aa" typeName="Melee Weapon">
               <characteristics>
                 <characteristic name="Melee Weapon Strength" typeId="98e7-55ef-7ced-d4ba">+0</characteristic>
-                <characteristic name="Traits" typeId="39e3-f945-7956-ad4e">
-</characteristic>
+                <characteristic name="Traits" typeId="39e3-f945-7956-ad4e"/>
                 <characteristic name="Specials" typeId="85a9-0a2b-f966-0c8d">Grapple Attack (1), Stun Attack (1)</characteristic>
                 <characteristic name="Unique Effects" typeId="2561-7ce8-3a17-1289"/>
               </characteristics>
@@ -5717,8 +5715,7 @@ When using this weapon in a Melee Exchange, this model benefits from Prowess [At
               <characteristics>
                 <characteristic name="Description" typeId="6de4-d067-c2aa-0dc2">If this model ends its activation in contact with an element of Destructible Terrain, it may remove one Ammo Counter to remove that Terrain element.
 This model ignores Breath of Yurei and Darkness effects.
-After a successful Ranged Attack, Target models may have Line of Sight drawn to them and be Targeted, ignoring Breath of Yurei and Darkness, until the End Phase.
-</characteristic>
+After a successful Ranged Attack, Target models may have Line of Sight drawn to them and be Targeted, ignoring Breath of Yurei and Darkness, until the End Phase.</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -5733,8 +5730,7 @@ After a successful Ranged Attack, Target models may have Line of Sight drawn to 
                 <characteristic name="Ranged Weapon Strength" typeId="15aa-b6bd-6923-271f">Special</characteristic>
                 <characteristic name="Range Bands" typeId="be6a-50c6-d691-e2e9">3/5/7</characteristic>
                 <characteristic name="Traits" typeId="3410-4428-ef91-eb61">Ammo (5)</characteristic>
-                <characteristic name="Specials" typeId="cdaf-b6ac-89d4-39ef">
-</characteristic>
+                <characteristic name="Specials" typeId="cdaf-b6ac-89d4-39ef"/>
                 <characteristic name="Unique Effects" typeId="3bf8-6525-f003-4990">On a Successful Ranged Attack, centre a 2&quot; Pulse on the Target.
 Models in the Pulse gain a Fire (2) and a Stunned Marker.</characteristic>
               </characteristics>
