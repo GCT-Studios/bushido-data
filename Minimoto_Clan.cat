@@ -5055,7 +5055,7 @@ Requirement [The Legation]</characteristic>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Minimoto Hikaru" id="9901-5d89-0775-b635" collective="false" hidden="false" import="true" type="model">
+    <selectionEntry name="Masaema Hikaru" id="9901-5d89-0775-b635" collective="false" hidden="false" import="true" type="model">
       <categoryLinks>
         <categoryLink name="Faction: Minimoto Clan" id="799a-508a-00d7-504e" hidden="false" primary="false" targetId="7ad5-75e1-6134-ca44"/>
         <categoryLink name="Samurai" id="32c8-d054-8872-adfd" hidden="false" primary="false" targetId="e12a-f782-3281-7444"/>
@@ -5087,7 +5087,7 @@ Requirement [The Legation]</characteristic>
             <infoLink name="Leadership" id="46ee-7f65-362a-ec95" hidden="false" targetId="8ec4-bfdc-8c03-f631" type="rule"/>
           </infoLinks>
           <profiles>
-            <profile name="Minimoto Hikaru" id="b041-f97d-58c7-a61b" hidden="false" typeId="b175-cf39-0ab9-4d58" typeName="Character Traits">
+            <profile name="Masaema Hikaru" id="b041-f97d-58c7-a61b" hidden="false" typeId="b175-cf39-0ab9-4d58" typeName="Character Traits">
               <characteristics>
                 <characteristic name="Traits" typeId="6fb8-4540-ed80-9332">Armour (4), Aware, Bear Stands Alone, Fearless, Indomitable (1), Leadership [Ashigaru]:(1/6&quot;), Prowess [Melee]:(1), Resistance (2), Vengeance [Tadao]</characteristic>
               </characteristics>
@@ -5145,7 +5145,7 @@ This effect cannot prevent an Enemy model from using a declared Ki Feat.</charac
         </modifier>
       </modifiers>
       <profiles>
-        <profile name="Minimoto Hikaru" id="2a7e-e140-a456-f31c" hidden="false" typeId="08e8-3cf2-6d1d-b8f0" typeName="Character Profile">
+        <profile name="Masaema Hikaru" id="2a7e-e140-a456-f31c" hidden="false" typeId="08e8-3cf2-6d1d-b8f0" typeName="Character Profile">
           <characteristics>
             <characteristic name="Melee Pool" typeId="eea0-d5a3-2540-a974">4</characteristic>
             <characteristic name="Melee Boost" typeId="4d43-9498-6fa0-8277">3</characteristic>
